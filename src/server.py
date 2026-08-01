@@ -1,8 +1,8 @@
-from mcp.server.fastmcp import FastMCP  # type: ignore[import-not-found]
+from mcp.server import MCPServer
 
 from .tools import register_all
 
-app = FastMCP("rvtdocs-mcp-py")
+app = MCPServer("rvtdocs-mcp-py")
 
 register_all(app)
 

@@ -4,7 +4,7 @@ version = "1.0.0"
 description = "Local search-first Revit API documentation MCP server"
 requires-python = ">=3.12"
 dependencies = [
-	"mcp>=1.28.1",
+	"mcp>=2.0.0",
 	"httpx>=0.28",
 	"trafilatura>=2.0.0",
 ]

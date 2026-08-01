@@ -32,7 +32,7 @@ Tools: search (7ms) | scan (1ms) | diff (1ms) | fetch (network)
 
 ```
 src/
-  server.py           # FastMCP entry point (wiring only)
+  server.py           # MCPServer entry point (wiring only)
   config.py           # Constants (BASE_URL, years, limits)
   cache_store.py      # In-memory LRU page cache
   fetcher.py          # HTTP client with cache
